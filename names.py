@@ -1,13 +1,13 @@
-from name_function import get_formated_name
+from names_function import get_formated_name
+print("Enter 'q' at any time to quit")
 
-print("Enter 'q' anytime to quit")
 while True:
-    first_name = input("\nEnter your first name: ")
-    if first_name == 'q':
+    first = input("\nEnter your first name: ").strip()
+    if first == 'q':
         break
-    second_name = input("Enter your secind name: ")
-    if second_name == 'q':
+    second = input("Enter your second name: ").strip()
+    if second == 'q':
         break
 
-    formatted_name = get_formated_name(first_name,second_name)
-    print(f"\tNeatly formated name: {formatted_name}")
+    formatted_name = get_formated_name(first,second)
+    print(f"\tFormatted name: {formatted_name}")
