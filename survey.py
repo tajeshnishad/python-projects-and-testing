@@ -13,3 +13,5 @@ class Annonymous_Survey:
         print("Survey Results: ")
         for response in self.response:
             print(f"- {response}")
+
+# Exercise A: Smart Thermostat
