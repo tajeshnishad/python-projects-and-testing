@@ -4,6 +4,7 @@ def set_age(age):
     return age
 
 try:
-    set_age(-5)
+    current_age = set_age(2)
+    print(current_age)
 except ValueError as e :
     print(f"Caught the error: {e}")
