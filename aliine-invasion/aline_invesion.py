@@ -5,6 +5,7 @@ import pygame
 class AlineInvasion:
     def __init__(self):
         pygame.init()    #initialises the background settings such as display,sound,fonts
+        self.clock = pygame.time.Clock()
 
         self.screen = pygame.display.set_mode((1200,800))    #Display Dimension
         pygame.display.set_caption("Aline Invasion")
@@ -18,6 +19,7 @@ class AlineInvasion:
                     sys.exit()
 
             pygame.display.flip()   # refreshes the screen to a new animation and erases the old screen / draws the most recently updated screen
+            self.clock.tick(99)
 
 if __name__ =="__main__":
     ai = AlineInvasion()
