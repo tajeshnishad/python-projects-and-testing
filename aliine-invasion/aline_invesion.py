@@ -1,5 +1,6 @@
 import sys
 from setting import Settings
+from ship import Ship
 
 import pygame
 
@@ -11,6 +12,7 @@ class AlineInvasion:
 
         self.screen = pygame.display.set_mode((self.setting.screen_width,self.setting.screen_length))    #Display Dimension
         pygame.display.set_caption("Alien Invasion")
+        self.ship = Ship(self)
 
     def run_game(self):                 # game controlled by here
         while True:
@@ -21,7 +23,7 @@ class AlineInvasion:
                     sys.exit()
 
             self.screen.fill(self.setting.big_colour)  #redraw the screen during each pass through the loop
-
+            self.ship.blitme()
             pygame.display.flip()   # refreshes the screen to a new animation and erases the old screen / draws the most recently updated screen
             self.clock.tick(99)     # how many times these loop be running per seconds
 
