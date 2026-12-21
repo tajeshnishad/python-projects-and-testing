@@ -1,3 +1,2 @@
-import matplotlib.pyplot as plt
-
-plt.style.available
+for x in range(1,101):
+    print(x)
