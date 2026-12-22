@@ -1,13 +1,20 @@
 import matplotlib.pyplot as mpl
 
 from random_walk import RandomWalk
-rw = RandomWalk()
 
-rw.fill_walk()
+while True:
+    rw = RandomWalk()
 
-fig, ax = mpl.subplots()
-ax.scatter(rw.x_values,rw.y_values,s=5)
+    rw.fill_walk()
 
-# ax.set_aspect("equal")
-mpl.savefig("random_walk.png",bbox_inches='tight')
-mpl.show()
+    fig, ax = mpl.subplots()
+    ax.scatter(rw.x_values,rw.y_values,c=rw.y_values,cmap=mpl.cm.Reds,s=5)
+
+    mpl.savefig("random_walk.png",bbox_inches='tight')
+    mpl.show()
+
+    question = input("Do u want to continue Y/N: " )
+    if question.upper() == 'Y':
+        True
+    else:
+        exit()
