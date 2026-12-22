@@ -6,11 +6,13 @@ while True:
     rw = RandomWalk()
 
     rw.fill_walk()
+    mpl.style.use("classic")
 
     fig, ax = mpl.subplots()
-    ax.scatter(rw.x_values,rw.y_values,c=rw.y_values,cmap=mpl.cm.Reds,s=5)
+    point_numbers = range(rw.numpoints)
 
-    mpl.savefig("random_walk.png",bbox_inches='tight')
+    ax.scatter(rw.x_values,rw.y_values,c=point_numbers,cmap=mpl.cm.Blues,edgecolors='none',s=5)
+
     mpl.show()
 
     question = input("Do u want to continue Y/N: " )
