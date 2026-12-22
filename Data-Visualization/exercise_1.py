@@ -27,3 +27,18 @@ az.set_ylabel("Cube of Values", fontsize = 12)
 
 mpl.show()
 
+print("\n")
+
+# 15-2) Colored Mapping 
+
+mpl.style.use("seaborn-v0_8-poster")
+x__values = range(1,100)
+y__values = [x**11 for x in range(1,100)]
+
+fig, asd = mpl.subplots()
+mpl.scatter(x__values,y__values,c = y__values,cmap=mpl.cm.Reds,s=20)
+
+asd.set_title("11 Times")
+asd.set_xlabel("Values",fontsize = 12)
+asd.set_ylabel("Values 11 times",fontsize = 12)
+mpl.show()
