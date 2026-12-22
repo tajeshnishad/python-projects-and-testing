@@ -6,7 +6,7 @@ rw.take_walk()
 
 mpl.style.use("classic")
 
-fig, ax = mpl.subplots()
+fig, ax = mpl.subplots(figsize = (20,15))
 number_range = range(rw.total_numbers)
 
 ax.scatter(rw.x_values,rw.y_values,c=number_range,cmap = mpl.cm.Reds,edgecolors='none',s=1)
@@ -16,5 +16,5 @@ ax.scatter(rw.x_values[-1],rw.y_values[-1],c='blue',edgecolors='none',s=100)
 ax.get_xaxis().set_visible(False)
 ax.get_yaxis().set_visible(False)
 
-mpl.savefig("Data-Visualization/adding_plot_points.png")
+mpl.savefig("Data-Visualization/altering_size_tofill_the_screen.png")
 mpl.show()
