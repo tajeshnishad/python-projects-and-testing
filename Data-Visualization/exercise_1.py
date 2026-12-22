@@ -26,3 +26,4 @@ az.set_ylabel("Cube of Values", fontsize = 12)
 # az.axis([0,5000,0,5000_000_000_00])
 
 mpl.show()
+
