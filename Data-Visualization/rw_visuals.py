@@ -1,12 +1,12 @@
 from random_walk_prac import RandomWalkPractise
 import matplotlib.pyplot as mpl
 
-rw = RandomWalkPractise(50_000)
+rw = RandomWalkPractise(50_000_000)
 rw.take_walk()
 
 mpl.style.use("classic")
 
-fig, ax = mpl.subplots(figsize = (20,15))
+fig, ax = mpl.subplots(figsize = (20,10))
 number_range = range(rw.total_numbers)
 
 ax.scatter(rw.x_values,rw.y_values,c=number_range,cmap = mpl.cm.Reds,edgecolors='none',s=1)
