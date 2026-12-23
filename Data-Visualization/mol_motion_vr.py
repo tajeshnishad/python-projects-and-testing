@@ -15,5 +15,5 @@ ax.scatter(rw.x_values[-1],rw.y_values[-1],c='black',edgecolors='none',s=50)
 ax.get_xaxis().set_visible(False)
 ax.get_yaxis().set_visible(False)
 
-mpl.savefig("Data-Visualization/15-3Molecular_motion.png")
+mpl.savefig("Data-Visualization/15-4Modifing_motion[x=1].png")
 mpl.show()

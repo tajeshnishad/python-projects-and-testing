@@ -11,12 +11,12 @@ class MolecularMotion:
     def random_motion(self):
         while len(self.x_values) < self.num_points:
 
-            x_direction = choice([-1,1])
-            x_motion = choice([-9,-7,-5,-3,-1,2,4,6,8])
+            x_direction = choice([1])
+            x_motion = choice(range(0,5))
             x_steps = x_direction * x_motion
 
             y_direction = choice([-1,1])
-            y_motion = choice([-8,-6,-4,-2,1,3,5,7,9])
+            y_motion = choice(range(0,5))
             y_steps = y_direction * y_motion
 
             if x_steps == 0 and y_steps == 0:
