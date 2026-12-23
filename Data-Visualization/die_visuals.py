@@ -12,9 +12,10 @@ while flag is not False:
         flag = False
 
 frequencies = []
-poss_results = range(1,die.num_sides+1)
-for values in poss_results:
-    frequency = number_appeared.count(values)
+posi_results = range(1,die.num_sides+1)
+
+for result in posi_results:
+    frequency = number_appeared.count(result)
     frequencies.append(frequency)
 
 print(frequencies)
