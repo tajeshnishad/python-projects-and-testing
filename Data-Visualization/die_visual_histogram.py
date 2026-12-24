@@ -15,7 +15,8 @@ for results in poss_results:
     frequency = die_data.count(results)
     frequencies.append(frequency)
 
-fig = px.bar(x=poss_results,y=frequencies)
-fig = px.scatter(x=poss_results,y=frequencies)
-fig = px.line(x=poss_results,y=frequencies)
+title = "Results of rolling one die D6 1,000 times"
+labels = {"x": "Results","y": "Frequency of results"}
+
+fig = px.bar(x=poss_results,y=frequencies,title=title,labels=labels)
 fig.show()
