@@ -26,9 +26,9 @@ for row in reader:
     lows.append(low)
 
 fig, ax = mpl.subplots()
-ax.plot(dates,highs,c='green')
-ax.plot(dates,lows,c='blue')
-ax.fill_between(dates,highs,lows,facecolor = 'red',alpha= 0.5)
+ax.plot(dates,highs,c='green',alpha= 0.5)
+ax.plot(dates,lows,c='blue',alpha = 0.5)
+ax.fill_between(dates,highs,lows,facecolor = 'red',alpha= 0.1)
 ax.set_title("Daily high and low tmperature, 2021")
 
 fig.autofmt_xdate()
