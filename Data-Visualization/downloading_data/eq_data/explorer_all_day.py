@@ -25,7 +25,7 @@ for all_eq_dict in all_eq_dicts:
     lats.append(lat)
     titles.append(title)
 
-# title = all_eq_datas["metadata"]["title"]
+title = all_eq_datas["metadata"]["title"]
 
-fig = px.scatter_geo(lon=logs,lat=lats,title="All day Explorer",hover_name=titles,color=mags,color_continuous_scale="reds")
+fig = px.scatter_geo(lon=logs,lat=lats,title=title,hover_name=titles,color=mags,color_continuous_scale="reds")
 fig.show()
